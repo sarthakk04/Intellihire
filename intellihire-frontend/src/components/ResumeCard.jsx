@@ -1,5 +1,6 @@
 import React from "react";
 import jsPDF from "jspdf";
+import { parseMarkdownToJSX } from "../utils/textParser";
 
 function getStatusTone(status) {
     if (status === "COMPLETED") return "badge badge--success";
@@ -102,7 +103,7 @@ function ResumeCard({ resume, onTriggerActions }) {
             )}
 
             {/* Expandable/Scrollable AI Analysis */}
-            <div className="resume-card__analysis">{analysisText}</div>
+            <div className="resume-card__analysis">{parseMarkdownToJSX(analysisText)}</div>
 
             {/* Card Actions */}
             <div className="resume-card__actions">

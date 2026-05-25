@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 import toast from "react-hot-toast";
+import { parseMarkdownToJSX } from "../utils/textParser";
 
 function ResumeActionsModal({ resume, onClose, token }) {
     const [activeSubTab, setActiveSubTab] = useState("interview"); // "interview" | "email"
@@ -113,7 +114,7 @@ function ResumeActionsModal({ resume, onClose, token }) {
                                     <span>AI is writing customized questions targeting {resume.candidateName}'s background...</span>
                                 </div>
                             ) : (
-                                <pre className="modal-pre-wrap">{prepContent || "No interview prep found."}</pre>
+                                <div className="modal-pre-wrap">{parseMarkdownToJSX(prepContent) || "No interview prep found."}</div>
                             )}
                         </div>
                     )}
@@ -150,7 +151,7 @@ function ResumeActionsModal({ resume, onClose, token }) {
                                     <span>AI is drafting your customized email template...</span>
                                 </div>
                             ) : (
-                                <pre className="modal-pre-wrap">{emailContent || "No email template found."}</pre>
+                                <div className="modal-pre-wrap">{parseMarkdownToJSX(emailContent) || "No email template found."}</div>
                             )}
                         </div>
                     )}

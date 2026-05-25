@@ -1170,3 +1170,64 @@
     padding: 24px;
   }
 }
+
+/* ==========================================================================
+   Premium AI Analysis & Markdown Styling
+   ========================================================================== */
+.analysis-h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #3b82f6;
+  margin: 16px 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.analysis-h3:first-of-type {
+  margin-top: 0;
+}
+
+.analysis-h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #60a5fa;
+  margin: 20px 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  padding-bottom: 6px;
+}
+
+.analysis-p {
+  font-size: 0.94rem;
+  color: #e2e8f0;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.analysis-list {
+  padding-left: 20px;
+  margin: 0 0 16px;
+  list-style-type: disc;
+}
+
+.analysis-li {
+  font-size: 0.92rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.analysis-li strong {
+  color: #fff;
+}
+
+.analysis-p strong {
+  color: #93c5fd;
+}
+
+.modal-pre-wrap {
+  display: block;
+  font-family: inherit;
+  white-space: normal; /* Override pre-wrap block behavior since we parse HTML tags */
+}
